@@ -7,7 +7,7 @@ This is a Python project that contains a Number Guessing Game and a Word Counter
 
 ### Number Guessing Game
 - Generates a random number between 1 and 100.
-- Gives the player 5 attempts.
+- Gives the player 10 attempts.
 - Provides hints like Too High and Too Low.
 - Calculates the score based on attempts.
 - Stores the best score.
